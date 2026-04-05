@@ -1,0 +1,9 @@
+qdrant-client
+python-dotenv
+langchain-huggingface
+sentence-transformers
+fastapi[standard]
+langchain-text-splitters
+langchain-qdrant
+bcrypt
+sqlmodel

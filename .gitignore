@@ -1,0 +1,8 @@
+.env
+copilot_instructions.md
+kunal.txt
+resume.tex
+.venv
+**/__pycache__
+**/.DS_Store
+*.py[cod]
